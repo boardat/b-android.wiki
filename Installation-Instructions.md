@@ -1,8 +1,8 @@
 Windows 7 Installation Instructions: <br /><br />
 1. Install git with defaults: https://git-scm.com/download/win <br />
 2. Install TortoiseGit with defaults: https://tortoisegit.org/ <br />
-3. After TortoiseGit installation, you're prompted to reboot. Do as you're told.<br />
-4. Install JDK http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html<br />
+3. After TortoiseGit installation, you're prompted to reboot.<br />
+4. Install JDK 6 or higher. <a href="http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html">JDK 8</a><br />
 5. Install Android Studio: http://developer.android.com/sdk/index.html<br />
 6. Reboot. Now you're ready to be a b@ Android dev!<br /><br />
 
